@@ -34,14 +34,14 @@ An interactive ArcGIS Dashboard showing where and when traffic collisions happen
 | Publishing failed on an in-memory join | Exported the joined layer before sharing it |
 
 ## Limitations
--Located records only: 118,192 of 726,178 collisions (16.3%) have no usable coordinates or neighbourhood and are left out of the whole dashboard, including the neighbourhood rates. True rates are therefore likely somewhat higher than shown.
--Neighbourhood collision rates are fixed: the rates on the map and in the Top 10 list are 2015–2025 averages, so they do not change with the year or road-user filters.
--Approximate locations: most collisions are mapped to the nearest intersection, so many share one point.
--Rates are per resident, not per vehicle: downtown and highway-adjacent neighbourhoods carry heavy commuter traffic, so a high rate there partly reflects people passing through rather than local risk.
--Fixed population: all years use the 2021 Census.
--Highways are excluded: the 400-series highways and the QEW are policed by the OPP.
--Only involvement was reported: road-user fields show who was involved, not who was hurt.
--Preliminary data: Toronto Police describes this data as preliminary and does not guarantee its completeness. Totals can change when records are updated.
+- **Located records only:** 118,192 of 726,178 collisions (16.3%) have no usable coordinates or neighbourhood and are left out of the whole dashboard, including the neighbourhood rates. True rates are therefore likely somewhat higher than shown.
+- **Neighbourhood collision rates are fixed:** the rates on the map and in the Top 10 list are 2015–2025 averages, so they do not change with the year or road-user filters.
+- **Approximate locations:** most collisions are mapped to the nearest intersection, so many share one point.
+- **Rates are per resident, not per vehicle:** downtown and highway-adjacent neighbourhoods carry heavy commuter traffic, so a high rate there partly reflects people passing through rather than local risk.
+- **Fixed population:** all years use the 2021 Census.
+- **Highways are excluded:** the 400-series highways and the QEW are policed by the OPP.
+- **Road-user fields** show who was part of the collision and not who was hurt.
+- **Preliminary data:** Toronto Police describes this data as preliminary and does not guarantee its completeness. Totals can change when records are updated.
 
 ## Repository
 ```
