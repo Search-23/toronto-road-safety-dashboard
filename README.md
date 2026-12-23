@@ -14,9 +14,9 @@ An interactive ArcGIS Dashboard showing where and when traffic collisions happen
 - **Who** is involved: how often are pedestrians, cyclists and motorcyclists part of a collision?
 
 ## Key findings
-- **607,986 collisions with a usable location** were recorded by Toronto Police from 2015 to 2025, including **86,429 with injuries** and **597 people were killed**.
+- **607,986 collisions with a usable location** were recorded by Toronto Police from 2015 to 2025, including **86,429 with injuries**. **597 people were killed**.
 - **Afternoons are the peak:** the three busiest hours start at 3, 4 and 5 p.m.
-- **Collisions fell sharply during COVID-19 pandemic**, from about 65,000 in 2019 to about 36,000 a year in 2020 and 2021. They have recovered to about 57,000–59,000 a year.
+- **Collisions fell sharply during the COVID-19 pandemic**, from about 65,000 in 2019 to about 36,000 a year in 2020 and 2021. They have since recovered to about 57,000–59,000 a year.
 - **4.5%** of collisions involved a pedestrian or cyclist.
 - **Yonge-Bay Corridor has the highest rate** (65.83 collisions per 1,000 residents a year), followed by Wexford/Maryvale, Humber Summit and Yorkdale-Glen Park.
 - **Collisions with injuries concentrate downtown**, with smaller hot spots along major roads in Scarborough and North York.
