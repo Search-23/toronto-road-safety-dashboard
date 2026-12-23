@@ -2,7 +2,7 @@
 
 An interactive ArcGIS Dashboard showing where and when traffic collisions happen in Toronto and which of its 158 neighbourhoods have the highest collision rate per resident from 2015–2025.
 
-**[Open the live dashboard](https://www.arcgis.com/apps/dashboards/e6b237ec40fd45e88524496f8fb64654)**
+**[Click to open live dashboard](https://www.arcgis.com/apps/dashboards/e6b237ec40fd45e88524496f8fb64654)**
 
 ![Dashboard demo](img/demo.gif)
 
