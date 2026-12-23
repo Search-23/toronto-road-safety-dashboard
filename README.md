@@ -47,7 +47,7 @@ An interactive ArcGIS Dashboard showing where and when traffic collisions happen
 ```
 data/       Summary CSVs produced by the notebook
 img/        Screenshots and demo GIF
-notebooks/  01_collision_rates.ipynb: download, cleaning and rate calculation
+notebook/  01_collision_rates.ipynb: download, cleaning and rate calculation
 ```
 
 ## Data sources
