@@ -33,7 +33,7 @@ An interactive ArcGIS Dashboard showing where and when traffic collisions happen
 | Hour is stored as text | Wrote an Arcade data expression to convert it and group by hour |
 | Publishing failed on an in-memory join | Exported the joined layer before sharing it |
 
-Limitations
+## Limitations
 Located records only: 118,192 of 726,178 collisions (16.3%) have no usable coordinates or neighbourhood and are left out of the whole dashboard, including the neighbourhood rates. True rates are therefore likely somewhat higher than shown.
 Neighbourhood collision rates are fixed: the rates on the map and in the Top 10 list are 2015–2025 averages, so they do not change with the year or road-user filters.
 Approximate locations: most collisions are mapped to the nearest intersection, so many share one point.
