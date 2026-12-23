@@ -6,6 +6,8 @@ An interactive ArcGIS Dashboard showing where and when traffic collisions happen
 
 ![Dashboard demo](img/demo.gif)
 
+*Loading time has been trimmed. The dashboard queries live data, so charts can take up to 15 seconds to update.*
+
 ## Questions it answers
 - **Where** are collision rates highest in relation to population?
 - **When** do collisions happen, by year and hour of day?
