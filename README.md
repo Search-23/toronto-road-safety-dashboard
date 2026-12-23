@@ -29,7 +29,7 @@ An interactive ArcGIS Dashboard showing where and when traffic collisions happen
 |---|---|
 | Map-view totals undercounted by about 16% | Traced it to records with placeholder coordinates (0) and filtered them out |
 | Totals did not match the year chart | Dates are stored at midnight, so the filter included January 1, 2026; changed it to "before January 1, 2026" |
-| Heat map saturated with more than 98,000 injury collisions | Replaced it with a grid, plus clusters when zoomed in |
+| Heat map saturated with more than 98,000 injury collisions | Replaced it with a grid plus clusters when zoomed in |
 | Hour is stored as text | Wrote an Arcade data expression to convert it and group by hour |
 | Publishing failed on an in-memory join | Exported the joined layer before sharing it |
 
