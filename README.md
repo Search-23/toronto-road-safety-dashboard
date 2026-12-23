@@ -19,7 +19,7 @@ An interactive ArcGIS Dashboard showing where and when traffic collisions happen
 - **Collisions fell sharply during the COVID-19 pandemic**, from about 65,000 in 2019 to about 36,000 a year in 2020 and 2021. They have since recovered to about 57,000–59,000 a year.
 - **4.5%** of collisions involved a pedestrian or cyclist.
 - **Yonge-Bay Corridor has the highest rate** (65.83 collisions per 1,000 residents a year), followed by Wexford/Maryvale, Humber Summit and Yorkdale-Glen Park.
-- **Collisions with injuries concentrate downtown**, with smaller hot spots along major roads in Scarborough and North York.
+- **Collisions with injuries concentrate downtown**, with smaller hot spots along major roads in Scarborough and North York according to the injuries grid map.
 
 ## How it was built
 1. **Python (pandas):** downloaded the collision records from the Toronto Police REST service and calculated rates per 1,000 residents.
