@@ -56,4 +56,5 @@ notebook/   01_collision_rates.ipynb: download, cleaning and rate calculation
 - City of Toronto: 2021 Neighbourhood Profiles (Statistics Canada Census)
 
 
+
 Built by Philip Ishola.
