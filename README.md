@@ -43,6 +43,7 @@ An interactive ArcGIS Dashboard showing where and when traffic collisions happen
 - **Highways are excluded:** the 400-series highways and the QEW are policed by the OPP.
 - **Road user fields** show who was part of the collision and not who was hurt.
 - **Preliminary data:** Toronto Police describes this data as preliminary and does not guarantee its completeness. Totals can change when records are updated.
+- **Collisions by hour of day chart:** responds to the year filter only and not to road user filters or the map view.
 
 ## Repository
 ```
