@@ -37,22 +37,23 @@ An interactive ArcGIS Dashboard showing where and when traffic collisions happen
 - **Located records only:** 118,192 of 726,178 collisions (16.3%) have no usable coordinates or neighbourhood and are left out of the whole dashboard, including the neighbourhood rates. True rates are therefore likely somewhat higher than shown.
 - **Neighbourhood collision rates are fixed:** the rates on the map and in the Top 10 list are 2015–2025 averages, so they do not change with the year or road-user filters.
 - **Approximate locations:** most collisions are mapped to the nearest intersection, so many share one point.
-- **Rates are per resident, not per vehicle:** downtown and highway-adjacent neighbourhoods carry heavy commuter traffic, so a high rate there partly reflects people passing through rather than local risk.
+- **Collision rates are based on residents and not traffic volume:** downtown and highway-adjacent neighbourhoods carry heavy commuter traffic, so a high rate there partly reflects people passing through rather than local risk.
 - **Fixed population:** all years use the 2021 Census.
 - **Highways are excluded:** the 400-series highways and the QEW are policed by the OPP.
-- **Road-user fields** show who was part of the collision and not who was hurt.
+- **Road user fields** show who was part of the collision and not who was hurt.
 - **Preliminary data:** Toronto Police describes this data as preliminary and does not guarantee its completeness. Totals can change when records are updated.
 
 ## Repository
 ```
 data/       Summary CSVs produced by the notebook
 img/        Screenshots and demo GIF
-notebook/  01_collision_rates.ipynb: download, cleaning and rate calculation
+notebook/   01_collision_rates.ipynb: download, cleaning and rate calculation
 ```
 
 ## Data sources
 - [Toronto Police Service: Traffic Collisions](https://services.arcgis.com/S9th0jAJ7bqgIRjw/ArcGIS/rest/services/Traffic_Collisions_Open_Data/FeatureServer)
 - [Toronto Police Service: Neighbourhoods (158)](https://services.arcgis.com/S9th0jAJ7bqgIRjw/ArcGIS/rest/services/NEIGHBOURHOOD_158/FeatureServer)
 - City of Toronto: 2021 Neighbourhood Profiles (Statistics Canada Census)
+
 
 Built by Philip Ishola.
