@@ -1,1 +1,58 @@
-# toronto-road-safety-dashboard
+# Toronto Road Safety Dashboard
+
+An interactive ArcGIS Dashboard showing where and when traffic collisions happen in Toronto and which of its 158 neighbourhoods have the highest collision rate per resident from 2015–2025.
+
+**[Open the live dashboard](https://www.arcgis.com/apps/dashboards/e6b237ec40fd45e88524496f8fb64654)**
+
+![Dashboard demo](img/demo.gif)
+
+## Questions it answers
+- **Where** are collision rates highest in relation to population?
+- **When** do collisions happen, by year and hour of day?
+- **Who** is involved: how often are pedestrians, cyclists and motorcyclists part of a collision?
+
+## Key findings
+- **607,986 collisions with a usable location** were recorded by Toronto Police from 2015 to 2025, including **86,429 with injuries** and **597 people were killed**.
+- **Afternoons are the peak:** the three busiest hours start at 3, 4 and 5 p.m.
+- **Collisions fell sharply during COVID-19 pandemic**, from about 65,000 in 2019 to about 36,000 a year in 2020 and 2021. They have recovered to about 57,000–59,000 a year.
+- **4.5%** of collisions involved a pedestrian or cyclist.
+- **Yonge-Bay Corridor has the highest rate** (65.83 collisions per 1,000 residents a year), followed by Wexford/Maryvale, Humber Summit and Yorkdale-Glen Park.
+
+## How it was built
+1. **Python (pandas):** downloaded the collision records from the Toronto Police REST service and calculated rates per 1,000 residents.
+2. **ArcGIS Pro:** joined the rates to neighbourhood boundaries and published a hosted layer.
+3. **ArcGIS Online:** designed the web map, with a rate choropleth, injury grid, clusters and Arcade pop-ups.
+4. **ArcGIS Dashboards:** added indicators, charts, a Top 10 list, and filters by year, road user and map view.
+
+## Problems and solutions
+| Problem | Solution |
+|---|---|
+| Map-view totals undercounted by about 16% | Traced it to records with placeholder coordinates (0) and filtered them out |
+| Totals did not match the year chart | Dates are stored at midnight, so the filter included January 1, 2026; changed it to "before January 1, 2026" |
+| Heat map saturated with more than 98,000 injury collisions | Replaced it with a grid, plus clusters when zoomed in |
+| Hour is stored as text | Wrote an Arcade data expression to convert it and group by hour |
+| Publishing failed on an in-memory join | Exported the joined layer before sharing it |
+
+## Limitations
+- **Located records only:** 118,309 of 726,295 collisions (16.3%) have no usable coordinates and are left out of the map, indicators and charts.
+- **Rates come from a separate calculation:** they use every record assigned to one of the 158 neighbourhoods, and do not change with the dashboard filters.
+- **Approximate locations:** most collisions are mapped to the nearest intersection, so they tend toshare one point.
+- **Rates are per resident, not per vehicle:** areas with many commuters or visitors rank higher.
+- **Fixed population:** all years use the 2021 Census data.
+- **Highways are excluded:** the 400-series highways and the QEW are policed by the OPP.
+- **Involvement, not injury:** road-user fields show who was involved, not who was hurt.
+- **Live data:** totals can change when Toronto Police updates its records.
+
+## Repository
+```
+data/       Summary CSVs produced by the notebook
+img/        Screenshots and demo GIF
+notebooks/  01_collision_rates.ipynb: download, cleaning and rate calculation
+```
+
+## Data sources
+- [Toronto Police Service: Traffic Collisions](https://services.arcgis.com/S9th0jAJ7bqgIRjw/ArcGIS/rest/services/Traffic_Collisions_Open_Data/FeatureServer)
+- [Toronto Police Service: Neighbourhoods (158)](https://services.arcgis.com/S9th0jAJ7bqgIRjw/ArcGIS/rest/services/NEIGHBOURHOOD_158/FeatureServer)
+- City of Toronto: 2021 Neighbourhood Profiles (Statistics Canada Census)
+
+Built by Philip Ishola.
